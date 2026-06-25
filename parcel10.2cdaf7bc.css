@@ -1,0 +1,25 @@
+.color-block, .red, .blue, .green {
+  width: 100px;
+  height: 100px;
+}
+
+.red {
+  background-color: #cd8e8e;
+}
+
+.blue {
+  background-color: #8080c0;
+}
+
+.green {
+  background-color: #79c979;
+}
+
+.color-game {
+  display: flex;
+}
+
+.set-time {
+  margin-top: 50px;
+}
+/*# sourceMappingURL=parcel10.2cdaf7bc.css.map */
